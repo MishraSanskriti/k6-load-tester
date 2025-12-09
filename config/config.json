@@ -1,0 +1,6 @@
+{
+  "base_url": "https://test.k6.io",
+  "vus": 10,
+  "duration": "30s",
+  "endpoint": "/"
+}
