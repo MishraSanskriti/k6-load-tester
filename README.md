@@ -20,16 +20,17 @@ Node.js and npm installed
 K6 installed globally
 Python 3
 
-Project Structure
+```text
 k6-load-tester/
 ├── config/
-│   └── config.json         # Test configuration (base_url, VUs, duration, endpoint)
+│   └── config.json
 ├── scripts/
-│   └── run_test.py         # Python script to automate K6 test execution
+│   └── run_test.py
 ├── tests/
-│   └── load_test.js        # K6 JavaScript load test
-├── results/                # Generated HTML and JSON reports
+│   └── load_test.js
+├── results/
 └── README.md
+
 
 Configuration
 
